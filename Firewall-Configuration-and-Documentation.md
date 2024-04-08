@@ -28,7 +28,11 @@ Cable the w01 box with a LAN cable.
 We will enter into our W01 box by using default credentials at first, then change the PC name to w01-team, then add a new local admin user by typing in "lusrmgr.msc" and adding a new user, then adding that new user into the Administrators Group, and disabling the default champuser account.
 
 
-We will configure our IPv4 manually by opening the 
+We will configure our IPv4 manually via the control panel. Opening Control Panel, navigate to IPv4 (Control Panel> Network and Internet > Network and Sharing Center > Ethernet0 > Properties > IPv4 Properties > Internet Protocol Version 4), and change your IP, DNS, 
+
+![image](https://github.com/AinsleyPlayer/Final-Project---team/assets/90421152/134c5376-f838-4960-b158-d5c7d7595592)
+
+
 
 
 and configure our PFSense.
