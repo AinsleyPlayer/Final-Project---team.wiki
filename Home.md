@@ -25,5 +25,5 @@ The Final Deliverable will include:
 - Group Policy completed
 - Final Documentation is completed
 
-![image](https://github.com/AinsleyPlayer/Final-Project---team/assets/90421152/82795162-095e-417f-9d90-965fcd3ffba5)
+![image](https://github.com/AinsleyPlayer/Final-Project---team/assets/90421152/985be299-28d8-4112-bc30-72ff9ce1260f)
 
