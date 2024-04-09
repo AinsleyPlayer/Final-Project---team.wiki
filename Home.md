@@ -27,3 +27,6 @@ The Final Deliverable will include:
 
 ![image](https://github.com/AinsleyPlayer/Final-Project---team/assets/90421152/985be299-28d8-4112-bc30-72ff9ce1260f)
 
+
+
+Note: enable ″File and Printer Sharing (echo request - incoming ICMPv4 traffic)″ for domain and private on Inbound and Outbound firewall rules on each box.
