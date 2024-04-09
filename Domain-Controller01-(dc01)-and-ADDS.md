@@ -34,3 +34,11 @@ Make sure everything is set up correctly by trying to ping. If you can't ping, g
 To start setting up or AD=DS and Domain we will start PowerShell by typing in "powershell" into the CLI. We will be downloading the services by running the command "Install-WindowsFeature AD-Domain-Services -IncludeManagementTools". 
 
 
+![image](https://github.com/AinsleyPlayer/Final-Project---team/assets/90421152/52259e28-fbe4-4566-a040-52ae047f6fd4)
+
+
+And run the command "Install-ADDSForest -DomainName team.local"
+
+![image](https://github.com/AinsleyPlayer/Final-Project---team/assets/90421152/21b07d76-36a2-4eb6-b880-6fe48cd42ac4)
+
+After successfully installing both, add both the w01, w02, boxes to join the domain, along with mgmt01 etc.
