@@ -25,19 +25,47 @@ Cable the w01 box with a LAN cable.
 ![image](https://github.com/AinsleyPlayer/Final-Project---team/assets/90421152/770f9ce9-7ba1-4d21-bd4e-b7c79529926d)
 
 
-We will enter into our W01 box by using default credentials at first, then change the PC name to w01-team, then add a new local admin user by typing in "lusrmgr.msc" and adding a new user, then adding that new user into the Administrators Group, and disabling the default champuser account.
+We will enter into our W01 box by using default credentials at first, then change the PC name to w01-team, then add a new local admin user by typing in "lusrmgr.msc" and adding a new user, then adding that new user into the Administrators Group, and make sure the password never expires, and disable the default "champuser" account.
 
 
-We will configure our IPv4 manually via the control panel. Opening Control Panel, navigate to IPv4 (Control Panel> Network and Internet > Network and Sharing Center > Ethernet0 > Properties > IPv4 Properties > Internet Protocol Version 4), and change your IP, DNS, default gateway, and subnet.
+![image](https://github.com/AinsleyPlayer/Final-Project---team/assets/90421152/bae0b6de-8884-46e3-b1ca-bbb2d459b8c4)
+
+
+We will configure our IPv4 manually via the control panel. Opening Control Panel, navigate to IPv4 (Control Panel> Network and Internet > Network and Sharing Center > Ethernet0 > Properties > IPv4 Properties > Internet Protocol Version 4), and change your IP, DNS, default gateway, and subnet. (Until you configure your AD DNS and add this computer to the domain, place 8.8.8.8 as your DNS).
 
 ![image](https://github.com/AinsleyPlayer/Final-Project---team/assets/90421152/134c5376-f838-4960-b158-d5c7d7595592)
 
 
 
+***
 
-and configure our PFSense.
+## PFSense
 
-The IP address for w01 is 172.15.1.50 and runs on Windows 10
+Still within the w01 box, go into a browser and go to the website https://172.16.1.2 or your LAN IP and configure PFSense. Make sure that the password you set for recovery is written down somewhere. 
 
+
+![image](https://github.com/AinsleyPlayer/Final-Project---team/assets/90421152/8c6b4b5d-275c-4c1c-8c5e-14fd8a7b1a07)
+
+
+
+
+***
+
+## Workstation02 Configuration
+
+Cable this box with a LAN cable.
+
+
+We will enter into our W01 box by using default credentials at first, then change the PC name to w02-team, then add a new local admin user by typing in "lusrmgr.msc" and adding a new user, then adding that new user into the Administrators Group, and make sure the password never expires, and disable the default "champuser" account.
+
+
+We will configure our IPv4 manually via the control panel. Opening Control Panel, navigate to IPv4 (Control Panel> Network and Internet > Network and Sharing Center > Ethernet0 > Properties > IPv4 Properties > Internet Protocol Version 4), and change your IP, DNS, default gateway, and subnet. (Until you configure your AD DNS and add this computer to the domain, place 8.8.8.8 as your DNS).
+
+For this box, the addresses and configurations are as follows:
+
+- IP Address:172.16.1.149
+- Subnet Mask: 255.255.255.0
+- Default Gateway:
+- DNS (after joined domain):
 
 
