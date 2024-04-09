@@ -33,8 +33,16 @@ We will enter into our W01 box by using default credentials at first, then chang
 
 We will configure our IPv4 manually via the control panel. Opening Control Panel, navigate to IPv4 (Control Panel> Network and Internet > Network and Sharing Center > Ethernet0 > Properties > IPv4 Properties > Internet Protocol Version 4), and change your IP, DNS, default gateway, and subnet. (Until you configure your AD DNS and add this computer to the domain, place 8.8.8.8 as your DNS).
 
-![image](https://github.com/AinsleyPlayer/Final-Project---team/assets/90421152/134c5376-f838-4960-b158-d5c7d7595592)
+For this box, the addresses and configurations are as follows:
 
+- IP Address:172.16.1.50
+- Subnet Mask: 255.255.255.0
+- Default Gateway: 172.16.1.2
+- DNS (after joined domain): 172.16.1.12
+- Alternate DNS(after joined domain): 172.16.1.13
+
+
+![image](https://github.com/AinsleyPlayer/Final-Project---team/assets/90421152/e610adcf-9b0d-4d4f-af9e-345aa652d603)
 
 
 ***
@@ -65,7 +73,8 @@ For this box, the addresses and configurations are as follows:
 
 - IP Address:172.16.1.149
 - Subnet Mask: 255.255.255.0
-- Default Gateway:
-- DNS (after joined domain):
+- Default Gateway: 172.16.1.2
+- DNS (after joined domain): 172.16.1.12
+- Alternate DNS(after joined domain): 172.16.1.12
 
 
