@@ -75,6 +75,9 @@ For this box, the addresses and configurations are as follows:
 - Subnet Mask: 255.255.255.0
 - Default Gateway: 172.16.1.2
 - DNS (after joined domain): 172.16.1.12
-- Alternate DNS(after joined domain): 172.16.1.12
+- Alternate DNS(after joined domain): 172.16.1.13
+
+
+![image](https://github.com/AinsleyPlayer/Final-Project---team/assets/90421152/02b207fd-cffb-4075-9c92-6c41b63fb18d)
 
 
