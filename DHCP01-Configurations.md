@@ -44,7 +44,7 @@ The file should be located at "/etc/dhcp/dhcpd.conf'
 
 Configure the following:
 
-`
+
 failover peer "failover" {
        primary;
        address 172.16.1.10;
@@ -67,6 +67,6 @@ subnet 172.16.1.0 netmask 255.255.255.0 {
        }
 }
 
-`
+
 
 
