@@ -5,7 +5,7 @@ We will be running the command 'nmtui' to go into and configure our network. We 
 - IP Address:172.16.1.11
 - Subnet Mask: 255.255.255.0
 - Default Gateway: 172.16.1.2
-- DNS: 172.16.1.12
+- DNS: 172.16.1.12 and 172.16.1.13
 - Domain: team.local
 
 
