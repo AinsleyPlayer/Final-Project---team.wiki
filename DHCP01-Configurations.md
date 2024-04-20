@@ -16,6 +16,7 @@ For our redundancy configurations, we will start off by installing dhcp with the
 
  sudo yum install dhcp -y
 
- '''
+
+'''
 
 
