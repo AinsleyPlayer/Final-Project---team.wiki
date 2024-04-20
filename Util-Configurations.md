@@ -24,5 +24,17 @@ Side note: disable the root ssh login access inside of the sshd_config file via 
 
 ## Adding Util to DNS
 
+Click into "Forward Lookup Zone" (as shown previously in the MGMT01 section) and into "team.local" and enter in the Virtual Machine, refresh, and double check they were successful by going into "Reverse Lookup Zone" and checking that the VM showed up there as well.
+
+
+***
+
+## Joining the Domain
+
+To join the domain, run the following commands:
+
+![image](https://github.com/AinsleyPlayer/Final-Project---team/assets/90421152/62d43f11-726c-40df-a2f0-525c29d3b927)
+
+![image](https://github.com/AinsleyPlayer/Final-Project---team/assets/90421152/d7923db2-1d48-423b-91cb-5bba9863dbe7)
 
 
