@@ -13,5 +13,16 @@ We will be running the command 'nmtui' to go into and configure our network. We 
 ![image](https://github.com/AinsleyPlayer/Final-Project---team/assets/90421152/5aaa62e5-7f40-499d-b47f-798bb59b951b)
 
 
+Exit out and use the command `systemctl restart network` to make sure that everything saves and runs, and change the root user's password for good measure. 
+
+
+
+Side note: disable the root ssh login access inside of the sshd_config file via the PermitRootLogin section changing it from "yes" to "no". Write and quit this file and restart, then start the sshd service.
+
+
+***
+
+## Adding Util to DNS
+
 
 
