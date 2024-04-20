@@ -13,6 +13,7 @@ We will be running the command 'nmtui' to go into and configure our network. We 
 For our redundancy configurations, we will start off by installing dhcp with the command  
 
 '''
+
  sudo yum install dhcp -y
 
  '''
