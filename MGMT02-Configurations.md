@@ -1,1 +1,2 @@
-ad
+# Milestone 2
+## Configuration
