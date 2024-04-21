@@ -12,6 +12,13 @@ Ensure that DHCP1 and DHCP2 are set up to provide DHCP services to your LAN with
 
 
 
+MGMT2 is set to serve as an Ansible controller, overseeing your entire domain except for the Windows workstations and the firewall. It will enable you to execute interactive commands on all the specified systems.
+
+
+
+
+
+
 
 
 
