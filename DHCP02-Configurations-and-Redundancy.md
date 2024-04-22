@@ -52,3 +52,7 @@ Configure the following:
 
 
 Lastly, restart the dhcp, and everything should be implemented properly. 
+
+## Redundant DHCP Test Video
+
+https://youtu.be/PUR1tiTjmXY
