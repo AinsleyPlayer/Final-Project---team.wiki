@@ -10,6 +10,9 @@ For this box (MGMT02) we will be using an Ansible controller system instead of h
 
 ***
 
+## Netplan Network Configurations
+
+
 Start off by adding a local admin user and a deployer user. 
 
 
@@ -40,6 +43,11 @@ To check that all of our configurations saved, run the command `ip a` within the
 
 
 
+
+## Hostname Change
+
+
+To change our hostname, still in the directory '/etc/netplan', run the command `sudo vi /etc/hotname`, and change the hostname from "Ubuntu" to "mgmt2-
 
 ***
 
