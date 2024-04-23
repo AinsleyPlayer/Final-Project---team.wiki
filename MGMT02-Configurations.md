@@ -51,3 +51,6 @@ To change our hostname, still in the directory '/etc/netplan', run the command `
 
 ***
 
+## Test Video
+
+https://youtu.be/XPDgUZ6Efl8
