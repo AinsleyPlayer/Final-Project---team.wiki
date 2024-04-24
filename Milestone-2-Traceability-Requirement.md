@@ -20,3 +20,4 @@ https://champlain.instructuremedia.com/embed/49ce08d4-e6c4-43b2-9df4-576cefdc5a0
 Documentation Overview
 
 https://champlain.instructuremedia.com/embed/33dcd6e0-ebfc-4f72-8fa4-f5f5e2c5119f
+https://champlain.instructuremedia.com/embed/57164c5b-d23d-4f51-bf0e-60f8c4c18277
