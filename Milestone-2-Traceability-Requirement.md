@@ -1,6 +1,10 @@
-Redundant Linux DHCP/Util is Domain Joined
+Util is Domain Joined
 
 https://youtu.be/Kb9Coyhjx7g
+
+Redundant Linux DHCP
+
+https://youtu.be/PUR1tiTjmXY
 
 Ansible Controller and Nodes Configuration/
 MGMT02 Configuration
