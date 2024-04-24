@@ -7,6 +7,9 @@ Cable this box with a LAN cable, and log in with the default credentials.
 
 For this box (MGMT02) we will be using an Ansible controller system instead of how MGMT01 runs. This box can control the domain in its entirety (minus our Windows workstation box and our Firewall box). After Hostname Configuration, add the MGMT02 box to forward and reverse DNS lookup zones.
 
+A full walkthrough of how to domain join MGMT02 to the domain can be found here:
+
+https://www.redhat.com/sysadmin/linux-active-directory
 
 ***
 
@@ -83,4 +86,9 @@ To see which version of Ansible you have, run the command `ansible --version`
 ***
 
 
-Our SSH
+Our SSH Keygen can be created/ found by running the command `cat /etc/sudoers.d/sys265`
+
+
+![image](https://github.com/AinsleyPlayer/Final-Project---team/assets/90421152/96306002-7870-4c9f-865d-39f0dd4491ff)
+
+
