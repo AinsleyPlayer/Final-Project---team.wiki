@@ -13,4 +13,10 @@ MGMT02 Configuration
 
 https://youtu.be/XPDgUZ6Efl8
 
-Updated Network Diagram/Documentation Overview
+Updated Network Diagram
+
+https://champlain.instructuremedia.com/embed/49ce08d4-e6c4-43b2-9df4-576cefdc5a02
+
+Documentation Overview
+
+https://champlain.instructuremedia.com/embed/33dcd6e0-ebfc-4f72-8fa4-f5f5e2c5119f
