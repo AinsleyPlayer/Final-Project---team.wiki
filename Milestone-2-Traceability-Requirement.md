@@ -1,4 +1,4 @@
-# Milestone 2 will include:
+# Milestone Two will include:
 
 Util is Domain Joined
 
