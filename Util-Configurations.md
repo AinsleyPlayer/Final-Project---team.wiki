@@ -38,5 +38,13 @@ To join the domain, run the following commands:
 ![image](https://github.com/AinsleyPlayer/Final-Project---team/assets/90421152/d7923db2-1d48-423b-91cb-5bba9863dbe7)
 
 
+
+***
+
+Setting up our Ansible none on our util box:
+
+![image](https://github.com/AinsleyPlayer/Final-Project---team/assets/90421152/14beb4fd-af05-4dfd-861e-c32c08262fe7)
+
+
 ## Test Video
 https://youtu.be/Kb9Coyhjx7g
