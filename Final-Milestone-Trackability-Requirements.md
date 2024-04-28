@@ -1,13 +1,12 @@
 The Final Milestone Will Include
 
 
-- Docker service is deployed
+Docker service is deployed
 
+Ansible Services
 
-- Ansible Services
+Ansible Users
 
-- Ansible Users
-
-- Group Policy completed
+Group Policy completed
  
-- Final Documentation is completed
+Final Documentation is completed
