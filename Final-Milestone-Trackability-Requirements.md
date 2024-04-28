@@ -8,6 +8,6 @@ The Final Milestone Will Include
 
 - Ansible Users
 
--Group Policy completed
-
--Final Documentation is completed
+- Group Policy completed
+ 
+- Final Documentation is completed
