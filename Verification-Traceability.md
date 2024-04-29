@@ -13,26 +13,7 @@
 | 11 | Use Ansible to install an apt-package. | [Test 11 (also used for Test 13)](https://youtu.be/tiVbjqrLCuQ)|
 | 12 | Use Ansible to install a yum package. | [Test 12 (Also used for Test 4](https://youtu.be/qIgcS9h8lqA)|
 |13| Use Ansible to add a new Linux local user can be an SSH user or one with a password. | [Test 13 (Also used for Test 11)](https://youtu.be/tiVbjqrLCuQ)|
-|14| Use Ansible to add a new Windows domain user. | [Test 14](https://youtu.be/_-jwim5wP-M)
-
-
-
-Requirement 15)
-
-Document Build and Config for the systems and their services. Any relevant config should be in your repo and linked to appropriately from your Wiki.
-
-Docker, DHCPx, DCx, MGMT2, DFSx and Util
-
-
-Requirement 16)
-
-Your Wiki should also contain your Test Plan in RVTM format. Ensure that the person responsible for deploying the service is documented as well as the test procedures. It is an excellent idea for the other team member to run the test to ensure the validity of the test procedure.
-
-
-Requirement 17)
-
-A professional demonstration using the screencasting software of your choice. You will need to experiment with this to determine the best way to present and capture as a remote team. Recording a google meet might be the most straight forward. Negative points will be assessed for a sloppy presentation.
-
+|14| Use Ansible to add a new Windows domain user. | [Test 14](https://youtu.be/_-jwim5wP-M) |
 
 
 
