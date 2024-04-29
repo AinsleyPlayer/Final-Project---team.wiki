@@ -59,5 +59,23 @@ Start docker with the command `systemctl start docker`, the `systemctl enable do
 
 We will start off by running the command `sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose`, to make the software we need accessible to us, and then set our needed permissions with the command `sudo chmod +x /usr/local/bin/docker-compose`, and lastly to make sure all runs as it should, run the command `docker-compose --version`.
 
+```
+mkdir mediawiki
 
+cd mediawiki/
+
+vim docker-compose.yml
+```
+
+We then filled out the following docker-compose.yml file:
+
+![image](https://github.com/AinsleyPlayer/Final-Project---team/assets/114191684/d0ea87c8-6578-4343-86a1-26ab1d8e8568)
+
+We decided to build our docker compose file from scratch so it could do exactly what we wanted without changing anything. We did use ChatGPT for help with syntax however but, everything else waas designed by us.
+
+```
+sudo docker-compose up -d
+```
+
+Now you can traverse to http://172.16.1.5 on any domain joined machine to configure mediawiki from there.
 
