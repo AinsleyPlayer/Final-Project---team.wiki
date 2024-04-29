@@ -37,4 +37,36 @@ dfs02:
 ![image](https://github.com/AinsleyPlayer/Final-Project---team/assets/90421152/e343eb4e-2084-4a7c-b5b8-e27aed76193b)
 
 
-After setting up the networks add both boxes to forward and reverse lookup zones on our AD box
+After setting up the networks add both boxes to forward and reverse lookup zones on our AD box, and then add both of these boxes to our Server Manager within MGMT01-team.
+
+
+![image](https://github.com/AinsleyPlayer/Final-Project---team/assets/90421152/b4e478d2-43bf-4ab6-97f2-ad5c02bdd869)
+
+
+***
+
+## File Server and DFS
+
+We now want to install the file server role onto both of our boxes, and configure all of our required tasks for file sharing.
+
+![image](https://github.com/AinsleyPlayer/Final-Project---team/assets/90421152/a6af5d17-9327-4819-bfc9-546272fdb1a6)
+
+We need to install the DFS Management Tools feature as a Remote Server Admin tool on MGMT01 for our file services, along with the DFS Namespace and DFS Replication for our file and storage services within the box. Check to also install Group Policy Management Features, and then make DSF Replication server roles on both of our dsf01 and dsf02 boxes. Install and if needed, restart after it is successful. 
+
+
+***
+## Namespace
+
+We are going to create a new Namespace through DSF Management (Server Manager > Tools > DSF Management), and install it. We are also going to create two folders with the paths \\dfs01-team\DFS, and \\dfs02-team\dfs02. We will also trigger a Replication Group after doing this. If all goes well you should be shown only green check marks.
+
+
+![image](https://github.com/AinsleyPlayer/Final-Project---team/assets/90421152/191861e7-f018-4984-9729-18f37c2e71f6)
+
+
+![image](https://github.com/AinsleyPlayer/Final-Project---team/assets/90421152/0f2812f8-0cd5-4125-bae6-3d2f7f5fb94b)
+
+
+***
+
+
+
