@@ -80,5 +80,15 @@ We are going to create a new Namespace through DSF Management (Server Manager > 
 
 ## Wallpaper
 
+To make our wallpaper accessible and shared, we are going to add it to our DFS share. Within DFS Share, we are going to save the image that we want as our wallpaper into that folder, along with its network address. 
+
+Start out by making a new OU, which you can name as you see fit, as long as you know it is for the corporate wallpaper, and move MGMT01 into this newly created OU.
+
+Next, we need to go into our Group Policy management and create a GPO within our corporate wallpaper inside of that domain, linking it here. After you have created this we need to edit our policy settings, enable the policy, and put our network path into the box, click on the "apply" button.
 
 ![image](https://github.com/AinsleyPlayer/Final-Project---team/assets/90421152/1ba39684-635f-48fb-a585-cfbfd0ae7f3d)
+
+![image](https://github.com/AinsleyPlayer/Final-Project---team/assets/90421152/8f800dd5-470e-4e7b-8823-481f2d2d785f)
+
+
+We need to make sure that this policy is being applied to computers and not users. Add a Loopback policy from the Group Policy section, and edit the Configure User Group Policy Loopback processing mode, and enable it with the Replace mode.
