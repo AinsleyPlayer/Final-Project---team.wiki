@@ -1,11 +1,11 @@
 The Final Milestone Will Include
 
 
-Docker service is deployed
+Docker service is deployed Timestamp(1.37)
 
 https://youtu.be/nCeJGRZP3r8
 
-Timestamp(1.37)
+
 
 
 
@@ -21,11 +21,10 @@ https://youtu.be/tiVbjqrLCuQ
 
 
 
-Group Policy completed
+Group Policy completed (Timestamp 0.00)
 
 https://youtu.be/nCeJGRZP3r8
 
-(Timestamp 0.00)
 
 
 
