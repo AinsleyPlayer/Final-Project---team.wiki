@@ -35,7 +35,7 @@ Milestone 1 Network Diagram:
 Milestone 2 Network Diagram:
 
 
-![image](https://github.com/AinsleyPlayer/Final-Project---team/assets/90421152/6588f7db-e57d-450d-913e-62623f04bad3)
+![image](https://github.com/AinsleyPlayer/Final-Project---team/assets/90421152/1b41aada-9d8b-4bf8-8c57-0eb3ee098591)
 
 
 Milestone 3 Network Diagram:
