@@ -13,7 +13,7 @@
 | 11 | Use Ansible to install an apt-package. | [Test 11 (also used for Test 13)](https://youtu.be/tiVbjqrLCuQ)|
 | 12 | Use Ansible to install a yum package. | [Test 12 (Also used for Test 4](https://youtu.be/qIgcS9h8lqA)|
 |13| Use Ansible to add a new Linux local user can be an SSH user or one with a password. | [Test 13 (Also used for Test 11)](https://youtu.be/tiVbjqrLCuQ)|
-|14| Use Ansible to add a new Windows domain user. | 
+|14| Use Ansible to add a new Windows domain user. | [Test 14](https://youtu.be/_-jwim5wP-M)
 
 
 
