@@ -25,7 +25,6 @@ The Final Deliverable will include:
 - Group Policy completed
 - Final Documentation is completed
 
-https://youtu.be/nCeJGRZP3r8
 
 Milestone 1 Network Diagram: 
 
