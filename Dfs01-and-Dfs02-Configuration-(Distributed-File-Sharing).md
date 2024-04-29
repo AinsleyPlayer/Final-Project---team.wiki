@@ -77,20 +77,6 @@ We are going to create a new Namespace through DSF Management (Server Manager > 
 
 ***
 
-## Remote Desktop
-
-
-![image](https://github.com/AinsleyPlayer/Final-Project---team/assets/90421152/139779c8-c108-43e3-813c-a2746834b9bd)
-
-
-![image](https://github.com/AinsleyPlayer/Final-Project---team/assets/90421152/24d29835-7490-464a-877c-91d88e52e379)
-
-![image](https://github.com/AinsleyPlayer/Final-Project---team/assets/90421152/c607a243-5df0-4c0e-9e0e-ee40dedd52ff)
-
-
-
-***
-
 
 ## Wallpaper
 
