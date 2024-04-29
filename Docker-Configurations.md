@@ -43,8 +43,10 @@ We need to first update our packages that already exist before continuing forwar
 
 To allow for apt to use packages instead of using HTTPS, we need to run the command `sudo apt install apt-transport-https ca-certificates curl software-properties-common`,  to add the GPG key, we need to run the command `curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`, To add our repo to APT sources we need to run the command `sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable`. Lastly, run the command `apt-cache policy docker-ce` before installing docker offically with the command `sudo apt install docker-ce`.
 
+![image](https://github.com/AinsleyPlayer/Final-Project---team/assets/90421152/797b1f3f-c18d-4fde-afa6-121b3917fba2)
 
-Start docker with the command `systemctl start docker`, and then check that it's running with the command `systemctl status docker`.
+
+Start docker with the command `systemctl start docker`, the `systemctl enable docker` and lastly, check that it's running with the command `systemctl status docker`.
 
 
 
@@ -53,4 +55,9 @@ Start docker with the command `systemctl start docker`, and then check that it's
 
 
 ## Docker Compose Install
+
+
+We will start off by running the command `sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose`, to make the software we need accessible to us, and then set our needed permissions with the command `sudo chmod +x /usr/local/bin/docker-compose`, and lastly to make sure all runs as it should, run the command `docker-compose --version`.
+
+
 
