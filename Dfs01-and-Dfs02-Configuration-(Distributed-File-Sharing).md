@@ -68,5 +68,21 @@ We are going to create a new Namespace through DSF Management (Server Manager > 
 
 ***
 
+## Group Policy
 
 
+
+
+***
+
+
+## Remote Desktop
+
+
+
+
+
+***
+
+
+## Wallpaper
