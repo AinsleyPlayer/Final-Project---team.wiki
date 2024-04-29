@@ -72,6 +72,37 @@ We are going to create a new Namespace through DSF Management (Server Manager > 
 
 ## Group Policy
 
+For this Group Policy, we want it to be a computer OU for our Linux boxes. This group name will be named "linux-admins", with a global scope and a security group. 
+
+![image](https://github.com/AinsleyPlayer/Final-Project---team/assets/90421152/9a753b88-5af1-40ed-b54d-c4e15a8d69cf)
+
+We next want to add a new user.
+
+![image](https://github.com/AinsleyPlayer/Final-Project---team/assets/90421152/896bf65b-abe1-4490-aeeb-2069dbcc183b)
+
+Make sure both are a member of the Active Directory Domain Services Folder.
+
+![image](https://github.com/AinsleyPlayer/Final-Project---team/assets/90421152/25ec46fa-be6c-495e-8cab-06d7c141e20e)
+
+
+Add a new OU and name it "linux-boxes"
+
+![image](https://github.com/AinsleyPlayer/Final-Project---team/assets/90421152/217827d2-d0ba-4c1b-9173-4b9eadc77782)
+
+And add the new group to this OU.
+
+![image](https://github.com/AinsleyPlayer/Final-Project---team/assets/90421152/e18c8e97-a301-4492-a63b-9a96ecd17cca)
+
+
+Along with delegating the following tasks
+
+![image](https://github.com/AinsleyPlayer/Final-Project---team/assets/90421152/38d17768-a582-446a-9031-cf8a6cba4aeb)
+
+
+If your group was successfully made, you should be able to "sudo -i" and check that it was made.
+
+
+![image](https://github.com/AinsleyPlayer/Final-Project---team/assets/90421152/c02a5146-4ae2-4649-a201-a6e606c78434)
 
 
 
