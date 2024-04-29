@@ -7,3 +7,50 @@ After cabling this box login with default credentials.
 
 ***
 
+## Netplan Network Configurations
+
+Start off by entering into the netplan directory with the command `cd /etc/netplam` and enter into the file "/etc/netplan/00-installer-config.yaml" file and go into edit mode to change the IP, gateway, DNS, and our domain name. Save the file after changing it and run the command `sudo netplan apply`.
+
+![image](https://github.com/AinsleyPlayer/Final-Project---team/assets/90421152/2e17dc6c-821a-4d0e-99a8-4b5cf24e8c10)
+
+For this box, the addresses and configurations are as follows:
+
+- IP Address: 172.16.1.5/24
+- DNS: 172.16.1.12, 172.16.1.13
+- Gateway: 176.16.1.2
+- Hostname: docker01-team
+- Host: team.local
+
+To change our hostname to as mentioned above, use the command `sudo vi /etc/hostname` and change the name from its default "Ubuntu" to "docker01-team". 
+
+
+***
+
+
+To add a user with sudo privileges, run the command `sudo adduser team`, to add the newly created user to our admin group, run the command `sudo usermod -aG adm team` and `sudo usermod -aG sudo team`. 
+
+Enter into the newly created "team" account with all its privileges by using the command `su - team`, and enter into the "/etc/cloud/cloud.cfg" file, change the name, write and quit, and reboot the system to make sure the name is changed. 
+
+After your system is set up and your name is changed, add it to our forward and reverse lookup zones for our AD.
+
+
+***
+
+
+## Docker Install
+
+We need to first update our packages that already exist before continuing forward, and run the command `sudo-apt update`, after doing this we may proceed to our first real order of business, which will be a semi-rapid fire of commands.
+
+To allow for apt to use packages instead of using HTTPS, we need to run the command `sudo apt install apt-transport-https ca-certificates curl software-properties-common`,  to add the GPG key, we need to run the command `curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`, To add our repo to APT sources we need to run the command `sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable`. Lastly, run the command `apt-cache policy docker-ce` before installing docker offically with the command `sudo apt install docker-ce`.
+
+
+Start docker with the command `systemctl start docker`, and then check that it's running with the command `systemctl status docker`.
+
+
+
+
+***
+
+
+## Docker Compose Install
+
